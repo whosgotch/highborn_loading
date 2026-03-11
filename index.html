@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Loading</title>
+
+<style>
+    body {
+        margin: 0;
+        background: black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: cover;
+    }
+</style>
+
+</head>
+<body>
+
+<img id="loadingImage">
+
+<script>
+const images = [
+    "loading_1.jpg",
+    "loading_2.jpg",
+    "loading_3.jpg",
+    "loading_4.jpg",
+    "loading_5.jpg"
+];
+
+const randomImage = images[Math.floor(Math.random() * images.length)];
+
+document.getElementById("loadingImage").src = randomImage;
+</script>
+
+</body>
+</html>
